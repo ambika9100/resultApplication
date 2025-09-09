@@ -1,0 +1,64 @@
+<html>
+<head>
+    <title>Check your result</title>
+</head>
+<style>
+    body{
+    background:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQuOsz5JGn-AY-Dh7CXylnBXWvLpHlaTSomYTKkUgrl0SSddTaE2pDT9gWW8yenC0SM2Y&usqp=CAU");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+    #result{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding-top:80px;
+    }
+    form{
+         padding:30px;
+         border:1.5px solid black;
+    }
+    button{
+           height:42px;
+           width:fit-content;
+           border:none;
+           border-radius:10px;
+           letter-spacing:2px;
+           background-color:blue;
+           color:white;
+           cursor:pointer;
+    }
+    input{
+          height:45px;
+		  width:220px;
+		  border:1px solid black;
+		  font-size:18px;
+		  outline:none;
+		  border-radius:12px;
+	      padding-left:12px;
+	      letter-spacing:1px;
+	      background:none;
+
+    }
+
+</style>
+<body>
+<marquee style="font-size:24px;padding-top:60px;">Check Your Result now !</marquee>
+<div id="result">
+
+    <form id="resultCheck" action="" method="post">
+        <input
+        type="text"
+        placeholder="Enter Your Id(roll no)"
+        />
+        <br/><br/>
+        <input
+            type="text"
+            placeholder="Enter your name"
+            />
+        <br/><br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<button>CheckResult</button>
+
+    </form>
+</div>
+</body>

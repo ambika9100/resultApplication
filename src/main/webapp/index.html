@@ -1,0 +1,104 @@
+<html>
+<head>
+    <title>Naresh IT</title>
+</head>
+<style>
+    body{
+    background:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQuOsz5JGn-AY-Dh7CXylnBXWvLpHlaTSomYTKkUgrl0SSddTaE2pDT9gWW8yenC0SM2Y&usqp=CAU");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+    header{
+           display:flex;
+           align-items:center;
+           justify-content:space-around;
+           padding:20px;
+    }
+
+    #pages{
+           display:flex;
+           column-gap:20px;
+    }
+
+    #pages>a{
+             font-size:20px;
+             font-weight:600;
+             letter-spacing:2px;
+             width:fit-content;
+             padding:10px;
+             border-radius:10px;
+             background-color:red;
+             color:white;
+    }
+
+    #pages>a:hover{
+                   border-radius:10px;
+                   cursor:pointer;
+                   background:none;
+                   color:red;
+    }
+    #login{
+      font-size:20px;
+      font-weight:600px;
+      letter-spacing-2px;
+      width:fit-content;
+      padding:10px;
+      border-radius:10px;
+      background-color:blue;
+      color:white;
+      text-decoration:none;
+    }
+    #login:hover{
+            cursor:pointer;
+            background-color:mediumblue;
+
+    }
+
+    #result-btn{
+               border:none;
+               font-size:20px;
+               background-color:red;
+               color:white;
+               border-radius:10px;
+               height:45px;
+               width:fit-content;
+    }
+    #result-btn:hover{
+                     background:none;
+                     color:red;
+                     border-radius:10px;
+                     border:2px solid red;
+                     cursor:pointer;
+    }
+
+</style>
+<body>
+<header>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzfUfHs6P3NTxCGY2578fFO78H4F9WcQG5DEN03ZZtTrE_czipCIwzt-hFsohindMukA&usqp=CAU" width="250"/>
+    <div id="pages">
+        <a>HOME</a>
+        <a>ALL COURSES</a>
+        <a>SERVICES</a>
+        <a>TRAINING</a>
+        <a>ABOUT</a>
+        <a>CONTACT</a>
+    </div>
+    <a id="login">Login</a>
+</header>
+<hr>
+<marquee>
+    <h2>Results of Screening Test Has Been Declared ! ! !</h2>
+</marquee>
+<br/><br/><br/><br/>
+<center>
+    <a href="result-check.html">
+        <button id="result-btn">Check Results</button>
+    </a>
+    <br/><br/><br/><br/>
+    <h1>Are You An Admin ?</h1>
+    <br/>
+    <a href="admin-login.html" id="login">Login As Admin</a>
+</center>
+</body>
+</html>
